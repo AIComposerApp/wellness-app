@@ -1,6 +1,6 @@
 {
-  "name": "Care Hero Section",
-  "description": "Pixel-perfect recreation of the hero section featuring high-end typography, frosted glass overlays, and rating badge.",
+  "name": "Aura Wellness Sanctuary",
+  "description": "Aura Healthcare & Wellness Sanctuary with Apple Control Center liquid glass navigation, dynamic video hero, and personalized member portal.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
